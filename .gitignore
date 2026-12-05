@@ -1,0 +1,26 @@
+# Claves y firma: NUNCA se suben
+.env
+*.env
+!.env.example
+local.properties
+*.jks
+*.keystore
+app-android/firma/
+
+# Datos personales y descargados (se crean al usar la app)
+nba/datos/
+tenis/datos/
+*.log
+*.apk
+
+# Python
+__pycache__/
+*.pyc
+
+# Android / Gradle
+app-android/.gradle/
+app-android/.kotlin/
+app-android/build/
+app-android/app/build/
+.idea/
+*.iml
